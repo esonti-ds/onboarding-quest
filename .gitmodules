@@ -1,0 +1,6 @@
+[submodule "challenge"]
+	path = challenge
+	url = https://github.com/esonti-ds/onboarding-challenge.git
+[submodule "solution"]
+	path = solution
+	url = https://github.com/esonti-ds/onboarding-solution.git
